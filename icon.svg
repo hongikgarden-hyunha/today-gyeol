@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="오늘의 결 앱 아이콘">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b948a"/>
+      <stop offset="1" stop-color="#2a554f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.24" r="0.5">
+      <stop offset="0" stop-color="#f7efd2" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#f7efd2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+  <circle cx="350" cy="152" r="54" fill="#f3e3b5"/>
+  <path d="M0 400 L120 270 L200 336 L300 246 L420 372 L512 316 L512 512 L0 512 Z" fill="#2a4f4a"/>
+  <rect x="72" y="392" width="368" height="12" rx="6" fill="#f5efe0" opacity="0.5"/>
+  <path d="M0 446 L120 376 L236 428 L348 356 L512 452 L512 512 L0 512 Z" fill="#1c3935"/>
+  <path d="M232 262 l16 -22 l16 22 z" fill="#1c3935" opacity="0.85"/>
+</svg>
